@@ -1,4 +1,11 @@
 Welcome to the preAPCS-1516 wiki!
+8/26/15 
 What is computer science? It is the study of computers 
 
 What is the difference between computer science and programming? Computer science involves computational thinking while programming involves codes.
+8/27/15
+What is a commandline? a mechanism used for a computer operating system
+
+what is it good for? typing commands to perform specific tasks 
+
+how do we create and edit files in GNU/linux? us command "CD"
