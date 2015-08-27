@@ -8,4 +8,4 @@ What is a commandline? a mechanism used for a computer operating system
 
 what is it good for? typing commands to perform specific tasks 
 
-how do we create and edit files in GNU/linux? us command "CD"
+how do we create and edit files in GNU/linux? use command "CD"
