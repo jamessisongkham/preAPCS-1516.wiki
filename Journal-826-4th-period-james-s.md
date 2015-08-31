@@ -9,3 +9,8 @@ What is a commandline? a mechanism used for a computer operating system
 what is it good for? typing commands to perform specific tasks 
 
 how do we create and edit files in GNU/linux? use command "CD"
+why do you need to know Linux commands for this class? Because it will make this class easier.
+
+8/31/15 Why practice combining Linux commands? Because it will help you get better at combining Linux commands.
+
+predict:what is the philosophy for Linux and what implications does this have for programming? The philosophy of Linux is the teaching of the computer program used for codes.
