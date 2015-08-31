@@ -14,3 +14,6 @@ why do you need to know Linux commands for this class? Because it will make this
 8/31/15 Why practice combining Linux commands? Because it will help you get better at combining Linux commands.
 
 predict:what is the philosophy for Linux and what implications does this have for programming? The philosophy of Linux is the teaching of the computer program used for codes.
+8/31/15 What is hazing and why is it bad? hazing is forcing somebody to do something humiliating in order to join a group.
+Does hazing or bullying happen in CS? When? Why? yes.anytime during class. because some people get competitive
+What is the Dunning-Kruger effect and how does it negatively impact CS? when people that know more judge other that know less
