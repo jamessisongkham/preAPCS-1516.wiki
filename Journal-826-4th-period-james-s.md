@@ -17,3 +17,4 @@ predict:what is the philosophy for Linux and what implications does this have fo
 8/31/15 What is hazing and why is it bad? hazing is forcing somebody to do something humiliating in order to join a group.
 Does hazing or bullying happen in CS? When? Why? yes.anytime during class. because some people get competitive
 What is the Dunning-Kruger effect and how does it negatively impact CS? when people that know more judge other that know less
+9/2/15 what is creativity? creativity is the expression of ideas and thoughts
