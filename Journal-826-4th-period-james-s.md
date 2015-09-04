@@ -23,3 +23,4 @@ What is the Dunning-Kruger effect and how does it negatively impact CS? when peo
 -define the problem
 -genertate the solution
 -decide the course of action
+9-4-15 What algorithmic art might you make? origami, knotting, 4d art
